@@ -1,0 +1,15 @@
+Copyright (c) 2026 Naman Dixit. All Rights Reserved.
+PROPRIETARY RESEARCH AND CODE LICENSE
+1. OWNERSHIP
+The "Coarse-Grained Open Non-Equilibrium Closure and Onsager-Machlup Path-Integral Dynamics in Many-Body Defect Systems" research proposal, original mathematical formulations as presented in the proposal, project-specific model architectures and algorithms, repository documentation, and author-written source code (collectively, the "Work") are the exclusive intellectual property of Naman Dixit (ORCID: 0009-0002-3358-3938).
+2. RESTRICTIONS
+No permission or license is granted to any person or entity to use, copy, reproduce, modify, adapt, implement, publish, distribute, sublicense, or create derivative works from the Work, in whole or in part, for academic, commercial, or any other purpose, without the prior explicit written permission of the copyright holder.
+3. PERMITTED VIEWING AND CITATION
+Permission is granted solely to view the repository contents and cite the publicly archived proposal for scholarly reference, provided full attribution is given to Naman Dixit and the official Zenodo DOI. Citation does not grant any right to implement or build upon the unpublished formulations or code without explicit consent.
+4. THIRD-PARTY ATTRIBUTIONS
+The reference study by Khiangte, Mondal, and Sarkar (arXiv:2612.10808v1), its equations, simulation frameworks, and findings remain the intellectual property of their respective authors. All third-party methods, datasets, software dependencies, and literature references are cited solely for academic context and are not claimed as the property of Naman Dixit.
+5. PERMISSIONS AND COLLABORATION CONTACT
+Requests for research collaboration, evaluation permissions, or licensing inquiries must be directed in writing to:
+Name: Naman Dixit
+Email: sci.dixit@gmail.com
+ORCID: https://orcid.org/0009-0002-3358-3938
