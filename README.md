@@ -7,8 +7,8 @@
 [![Author](https://img.shields.io/badge/Author-Naman%20Dixit-blue?style=flat-square)](mailto:sci.dixit@gmail.com)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--3358--3938-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-3358-3938)
 [![arXiv Reference](https://img.shields.io/badge/Ref-arXiv%3A2612.10808v1-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.10808)
-[![Status](https://img.shields.io/badge/Status-Proposal-orange?style=flat-square)]()
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](LICENSE.txt)
+[![DOI](https://zenodo.org/badge/github/1468979766.svg)](https://doi.org/10.5281/zenodo.24472916)
 
 *Naman Dixit*  
 Undergraduate Student Researcher, University of Rajasthan, Jaipur, India  
