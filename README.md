@@ -98,8 +98,8 @@ If you reference this proposal or its formulation, please cite:
   title        = {Coarse-Grained Open Non-Equilibrium Closure and Onsager--Machlup Path-Integral Dynamics in Many-Body Defect Systems},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.zenodo.24472916},
+  url          = {https://doi.org/10.5281/zenodo.24472916}
 }
 ```
 
